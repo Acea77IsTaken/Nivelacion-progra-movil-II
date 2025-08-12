@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Cosas">
         <activity
+            android:name=".RecuperarclaveActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VerificacionActivity"
+            android:exported="false" />
+        <activity
             android:name=".SplashActivity"
             android:exported="false" />
         <activity
